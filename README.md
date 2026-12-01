@@ -20,6 +20,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [MartLLM](#martllm)
+  - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
@@ -140,6 +141,13 @@ MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) an
 [Home](https://martllm.com/) |
 [Models](https://martllm.com/models) |
 [Pricing](https://martllm.com/docs/pricing)
+
+### Modelflare
+Modelflare is a hosted OpenAI-compatible API gateway with one API key for GPT, Claude, Gemini and image and video models, provider routing, ordered fallback, and per-request usage and cost.
+
+[Home](https://modelflare.dev/) |
+[Models](https://docs.modelflare.dev/models/) |
+[Pricing](https://modelflare.dev/pricing)
 
 ### NLP Cloud
 NLP Cloud offers high performance NLP API based on top-tier ML models.
