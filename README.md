@@ -94,6 +94,11 @@ AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes
 [Models](https://aiwave.live/models/) |
 [Pricing](https://aiwave.live/pricing)
 
+### Brocoding
+Brocoding is a pay-per-token OpenAI-compatible gateway with one key for about 20 models, including Claude, GPT, Gemini, DeepSeek and Grok, at prices below the official ones; a one-command installer wires it into T3 Code, Claude Code, Codex and OpenCode.
+
+[Home](https://brocod.ing) | [Models](https://brocod.ing/models) | [Pricing](https://brocod.ing/models)
+
 ### CloudGPU
 CloudGPU provides an OpenAI-compatible model API for developers.
 
