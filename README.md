@@ -19,6 +19,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Deepinfra](#deepinfra)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Kunavo](#kunavo)
   - [MartLLM](#martllm)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
@@ -133,6 +134,13 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Home](https://huggingface.co/) |
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
+
+### Kunavo
+Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
+
+[Home](https://kunavo.com/) |
+[Docs](https://kunavo.com/docs) |
+[Pricing](https://kunavo.com/pricing)
 
 ### MartLLM
 MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
