@@ -19,6 +19,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Deepinfra](#deepinfra)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Luger](#luger)
   - [MartLLM](#martllm)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
@@ -133,6 +134,13 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Home](https://huggingface.co/) |
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
+
+### Luger
+Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (streaming, tool calls, JSON output) with three chat models and up to 1M tokens of context; the balance is shared with its chat app.
+
+[Home](https://luger.ai/) |
+[Models](https://luger.ai/developers) |
+[Pricing](https://luger.ai/pricing)
 
 ### MartLLM
 MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
