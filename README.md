@@ -31,6 +31,7 @@ A list of awesome AI Model API providers, platforms, projects
 - [Open Source Projects](#open-source-projects)
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
+  - [Free LLM API Hub](#free-llm-api-hub)
 - [DIY](#diy)
   - [Amazon Web Service](#amazon-web-service)
   - [Google Cloud](#google-cloud)
@@ -211,6 +212,13 @@ Ollama.ai is an open-source project for building AI models.
 
 [Home](https://ollama.ai/) |
 [Models](#) |
+[Pricing](#)
+
+### Free LLM API Hub
+Free LLM API Hub is an open dataset (MIT) of AI model API providers that offer free tiers or trial credits, with a check date and a link to the provider's docs for each entry.
+
+[Home](https://freellmapihub.com/) |
+[Models](https://freellmapihub.com/api/) |
 [Pricing](#)
 
 ## DIY
