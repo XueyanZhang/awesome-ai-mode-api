@@ -20,6 +20,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [MartLLM](#martllm)
+  - [ModelFold](#modelfold)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
@@ -140,6 +141,12 @@ MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) an
 [Home](https://martllm.com/) |
 [Models](https://martllm.com/models) |
 [Pricing](https://martllm.com/docs/pricing)
+
+### ModelFold
+ModelFold provides one API key for chat, image generation, and video generation. Clients select the model in the request body.
+
+[Home](https://modelfold.ai/) |
+[API quickstart](https://modelfold.ai/docs/en/guide/quickstart)
 
 ### NLP Cloud
 NLP Cloud offers high performance NLP API based on top-tier ML models.
