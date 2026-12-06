@@ -13,17 +13,32 @@ A list of awesome AI Model API providers, platforms, projects
   - [OpenAI](#openai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
+  - [AssetFeed](#assetfeed)
+  - [CloudGPU](#cloudgpu)
+  - [Code By AI](#code-by-ai)
+  - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
   - [TokenScope](#tokenscope)
+  - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Kunavo](#kunavo)
+  - [Luger](#luger)
+  - [11book](#11book)
+  - [MartLLM](#martllm)
+  - [ModelFold](#modelfold)
+  - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
+  - [Teapot Router](#teapot-router)
   - [Together.ai](#togetherai)
+  - [Vectoree](#vectoree)
+  - [Voice Infra by miraiminds](#voice-infra-by-miraiminds)
   - [XiuRouter](#xiurouter)
 - [Open Source Projects](#open-source-projects)
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
+  - [Free LLM API Hub](#free-llm-api-hub)
 - [DIY](#diy)
   - [Amazon Web Service](#amazon-web-service)
   - [Google Cloud](#google-cloud)
@@ -87,6 +102,36 @@ AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes
 [Models](https://aiwave.live/models/) |
 [Pricing](https://aiwave.live/pricing)
 
+### Brocoding
+Brocoding is a pay-per-token OpenAI-compatible gateway with one key for about 20 models, including Claude, GPT, Gemini, DeepSeek and Grok, at prices below the official ones; a one-command installer wires it into T3 Code, Claude Code, Codex and OpenCode.
+
+[Home](https://brocod.ing) | [Models](https://brocod.ing/models) | [Pricing](https://brocod.ing/models)
+### AssetFeed
+AssetFeed provides its own embedding, reranker and OCR models for developers, with OpenAI-compatible embeddings and chat endpoints and a Cohere-style rerank endpoint, plus an AI text detector API. Free accounts get 100 credits a month.
+
+[Home](https://assetfeed.com/) |
+[Models](https://assetfeed.com/models) |
+[Pricing](https://assetfeed.com/pricing)
+
+### CloudGPU
+CloudGPU provides an OpenAI-compatible model API for developers.
+
+[Home](https://cloudgpu.app/) |
+[Models](https://cloudgpu.app/v1/models) |
+[Pricing](https://cloudgpu.app/api)
+
+### Code By AI
+Code By AI is a pay-per-token API gateway for AI coding agents: one API key and one prepaid balance for Claude, GPT/Codex and Gemini models, with OpenAI-compatible, Anthropic Messages and Gemini endpoints.
+
+[Home](https://www.codebyai.net/) |
+[Models](https://www.codebyai.net/models) |
+[Pricing](https://www.codebyai.net/pricing)
+
+### CodeI Lab
+CodeI Lab is a third-party GPT API gateway for coding agents that bills discounted credit for GPT-6 Astra/Sol, GPT-6.1 Sol/Terra and GPT-5.6 Sol/Terra over OpenAI or Claude protocols, configured for Claude Code, Codex CLI or OpenCode with one command.
+
+[Home](https://www.codeilab.com/)
+
 ### Deepinfra
 DeepInfra is a powerful machine learning platform that offers fast and scalable inference for top AI models.
 
@@ -101,12 +146,57 @@ TokenScope is an AI model API channel aggregation and price comparison platform,
 [Models](https://token-scope.com/channels) |
 [Pricing](https://token-scope.com/compare)
 
+### Heabsy
+Heabsy is an OpenAI- and Anthropic-compatible inference API for open-weight models; models in its EEA tier run on dedicated GPUs in EEA data centres with zero data retention.
+
+[Home](https://heabsy.com/) |
+[Models](https://heabsy.com/models) |
+[Pricing](https://heabsy.com/models)
+
 ### Hugging Face
 Hugging Face is an AI community that provides access to thousands of pretrained models.
 
 [Home](https://huggingface.co/) |
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
+
+### Kunavo
+Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
+
+[Home](https://kunavo.com/) |
+[Docs](https://kunavo.com/docs) |
+[Pricing](https://kunavo.com/pricing)
+### Luger
+Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (streaming, tool calls, JSON output) with three chat models and up to 1M tokens of context; the balance is shared with its chat app.
+
+[Home](https://luger.ai/) |
+[Models](https://luger.ai/developers) |
+[Pricing](https://luger.ai/pricing)
+### 11book
+11book is an independent hosted OpenAI-compatible API gateway with one API key for Claude, GPT, Gemini and Grok models, pay-as-you-go USD billing, and request-level usage details.
+
+[Home](https://11book.ai/) |
+[Models](https://11book.ai/pricing) |
+[Pricing](https://11book.ai/pricing)
+
+### MartLLM
+MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
+
+[Home](https://martllm.com/) |
+[Models](https://martllm.com/models) |
+[Pricing](https://martllm.com/docs/pricing)
+
+### ModelFold
+ModelFold provides one API key for chat, image generation, and video generation. Clients select the model in the request body.
+
+[Home](https://modelfold.ai/) |
+[API quickstart](https://modelfold.ai/docs/en/guide/quickstart)
+### Modelflare
+Modelflare is a hosted OpenAI-compatible API gateway with one API key for GPT, Claude, Gemini and image and video models, provider routing, ordered fallback, and per-request usage and cost.
+
+[Home](https://modelflare.dev/) |
+[Models](https://docs.modelflare.dev/models/) |
+[Pricing](https://modelflare.dev/pricing)
 
 ### NLP Cloud
 NLP Cloud offers high performance NLP API based on top-tier ML models.
@@ -115,12 +205,26 @@ NLP Cloud offers high performance NLP API based on top-tier ML models.
 [Models](https://nlpcloud.io/models) |
 [Pricing](https://nlpcloud.io/pricing)
 
+### MuAPI
+MuAPI provides a unified API for image, video, and audio generation with a live model catalog, model-specific endpoints, and asynchronous job results.
+
+[Home](https://muapi.ai) |
+[Models](https://muapi.ai/docs/models) |
+[Pricing](https://muapi.ai/pricing)
+
 ### RunAPI
 RunAPI is an OpenAI-compatible API platform for model APIs, media generation, and usage tracking.
 
 [Home](https://runapi.ai/) |
 [Models](https://runapi.ai/models) |
 [Pricing](https://runapi.ai/pricing)
+
+### Teapot Router
+Teapot Router is a hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key, with per-request cost, token, and latency logging, public machine-readable pricing, multi-upstream failover, and credit that never expires.
+
+[Home](https://teapotrouter.com/) |
+[Models](https://teapotrouter.com/en/pricing/claude-opus-5-5) |
+[Pricing](https://teapotrouter.com/api/pricing)
 
 ### Together
 Together AI provides a platform for collaborative AI development.
@@ -129,12 +233,34 @@ Together AI provides a platform for collaborative AI development.
 [Models](https://together.ai/models) |
 [Pricing](https://together.ai/pricing)
 
+### Vectoree
+Vectoree is a pay-as-you-go OpenAI-compatible gateway for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek, plus auth, Postgres and object storage, a CLI and agent skill, and a $5 welcome credit after CLI login and project link.
+
+[Home](https://vectoree.ai/) |
+[Models](https://vectoree.ai/product/model-plaza) |
+[Pricing](https://vectoree.ai/#pricing)
+
+### Voice Infra by miraiminds
+Voice Infra by miraiminds is a speech and language model API from India: Mira TTS on OpenAI's /v1/audio/speech protocol, Mira STT, and Gemma 4 26B served by Mira, on one API key, plus voice AI agents that place and answer phone calls in Hindi, Gujarati, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam and Hinglish.
+
+[Home](https://voice.miraiminds.co/) |
+[Models](https://voice.miraiminds.co/models) |
+[Pricing](https://voice.miraiminds.co/pricing)
+
 ### XiuRouter
 XiuRouter provides one API for leading models through OpenAI, Anthropic, and Gemini protocol routes, with scoped API keys and per-request usage and cost records.
 
 [Home](https://router.xiu.ai/) |
 [Models](https://docs.xiu.ai/router/models-pricing-usage/) |
 [Pricing](https://router.xiu.ai/pricing)
+
+### Plugsky
+Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one endpoint (`https://api.plugsky.com/v1`), flat Builder ($60/mo) and Scale ($120/mo) plans with no monthly token cap and no per-token overage, and private deployment by contract in Virginia, Frankfurt, UAE and Singapore (Riyadh on Enterprise only). Vendor-submitted; verify independently.
+
+[Home](https://plugsky.com/) |
+[Models](https://api.plugsky.com/v1/models) |
+[Pricing](https://plugsky.com/pricing) |
+[Enterprise API](https://plugsky.com/enterprise/ai-api-package)
 
 ## Open Source Projects
 
@@ -150,6 +276,13 @@ Ollama.ai is an open-source project for building AI models.
 
 [Home](https://ollama.ai/) |
 [Models](#) |
+[Pricing](#)
+
+### Free LLM API Hub
+Free LLM API Hub is an open dataset (MIT) of AI model API providers that offer free tiers or trial credits, with a check date and a link to the provider's docs for each entry.
+
+[Home](https://freellmapihub.com/) |
+[Models](https://freellmapihub.com/api/) |
 [Pricing](#)
 
 ## DIY
@@ -180,4 +313,3 @@ We encourage all contributions to this repository via an
 [issue](https://github.com/XueyanZhang/awesome-ai-mode-api/issues)
 or a
 [pull request](https://github.com/XueyanZhang/awesome-ai-mode-api/pulls)
-
