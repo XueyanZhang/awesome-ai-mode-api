@@ -20,6 +20,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Deepinfra](#deepinfra)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Luger](#luger)
   - [11book](#11book)
   - [MartLLM](#martllm)
   - [Modelflare](#modelflare)
@@ -149,6 +150,12 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
 
+### Luger
+Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (streaming, tool calls, JSON output) with three chat models and up to 1M tokens of context; the balance is shared with its chat app.
+
+[Home](https://luger.ai/) |
+[Models](https://luger.ai/developers) |
+[Pricing](https://luger.ai/pricing)
 ### 11book
 11book is an independent hosted OpenAI-compatible API gateway with one API key for Claude, GPT, Gemini and Grok models, pay-as-you-go USD billing, and request-level usage details.
 
