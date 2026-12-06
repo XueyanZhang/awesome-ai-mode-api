@@ -21,6 +21,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Impact Relay](#impact-relay)
   - [Kunavo](#kunavo)
   - [Luger](#luger)
   - [11book](#11book)
@@ -159,6 +160,13 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Home](https://huggingface.co/) |
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
+
+### Impact Relay
+Impact Relay is a hosted OpenAI-compatible API gateway with one API key and one prepaid balance for GPT, Claude, Gemini and Grok models, plus image, video and embedding models, with the cost of each request shown in its logs.
+
+[Home](https://impact-relay.com/) |
+[Models](https://impact-relay.com/models) |
+[Docs](https://impact-relay.com/docs)
 
 ### Kunavo
 Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
