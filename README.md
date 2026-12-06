@@ -18,6 +18,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
+  - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [Kunavo](#kunavo)
@@ -137,6 +138,13 @@ DeepInfra is a powerful machine learning platform that offers fast and scalable 
 [Home](https://deepinfra.com/) |
 [Models](https://deepinfra.com/models) |
 [Pricing](https://deepinfra.com/pricing)
+
+### TokenScope
+TokenScope is an AI model API channel aggregation and price comparison platform, helping developers find the cheapest and most reliable API providers across 159+ channels and 16,000+ models.
+
+[Home](https://token-scope.com/) |
+[Models](https://token-scope.com/channels) |
+[Pricing](https://token-scope.com/compare)
 
 ### Heabsy
 Heabsy is an OpenAI- and Anthropic-compatible inference API for open-weight models; models in its EEA tier run on dedicated GPUs in EEA data centres with zero data retention.
