@@ -18,6 +18,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
+  - [Giky API](#giky-api)
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
@@ -138,6 +139,14 @@ DeepInfra is a powerful machine learning platform that offers fast and scalable 
 [Home](https://deepinfra.com/) |
 [Models](https://deepinfra.com/models) |
 [Pricing](https://deepinfra.com/pricing)
+
+### Giky API
+Giky API offers asynchronous image and video generation for developers. A server-side bearer key authorizes task submission, and clients keep the returned task ID to poll status. Generation uses metered prepaid credits.
+
+[Home](https://gikyapi.com/) |
+[Models](https://gikyapi.com/models/) |
+[API quickstart](https://gikyapi.com/docs/) |
+[Pricing](https://gikyapi.com/pricing/)
 
 ### TokenScope
 TokenScope is an AI model API channel aggregation and price comparison platform, helping developers find the cheapest and most reliable API providers across 159+ channels and 16,000+ models.
