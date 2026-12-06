@@ -13,6 +13,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [OpenAI](#openai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
+  - [AssetFeed](#assetfeed)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
@@ -93,6 +94,13 @@ AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes
 [Home](https://aiwave.live/) |
 [Models](https://aiwave.live/models/) |
 [Pricing](https://aiwave.live/pricing)
+
+### AssetFeed
+AssetFeed provides its own embedding, reranker and OCR models for developers, with OpenAI-compatible embeddings and chat endpoints and a Cohere-style rerank endpoint, plus an AI text detector API. Free accounts get 100 credits a month.
+
+[Home](https://assetfeed.com/) |
+[Models](https://assetfeed.com/models) |
+[Pricing](https://assetfeed.com/pricing)
 
 ### CloudGPU
 CloudGPU provides an OpenAI-compatible model API for developers.
