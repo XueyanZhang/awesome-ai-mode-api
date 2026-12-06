@@ -20,6 +20,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Deepinfra](#deepinfra)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [Kunavo](#kunavo)
   - [Luger](#luger)
   - [11book](#11book)
   - [MartLLM](#martllm)
@@ -150,6 +151,12 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
 
+### Kunavo
+Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
+
+[Home](https://kunavo.com/) |
+[Docs](https://kunavo.com/docs) |
+[Pricing](https://kunavo.com/pricing)
 ### Luger
 Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (streaming, tool calls, JSON output) with three chat models and up to 1M tokens of context; the balance is shared with its chat app.
 
