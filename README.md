@@ -2,9 +2,11 @@
 
 # Awesome AI Model API
 ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-YES-green.svg)](https://github.com/XueyanZhang/awesome-ai-mode-api/graphs/commit-activity)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-YES-green.svg)](https://github.com/XueyanZhang/awesome-ai-model-api/graphs/commit-activity)
 
 A list of awesome AI Model API providers, platforms, projects
+
+If this list helps you, please give it a star ⭐
 ## Contents
 - [API Providers](#api-providers)
   - [Anthropic \ Claude 2](#anthropic--claude-2)
@@ -310,6 +312,8 @@ Microsoft Azure is a cloud computing service for building, testing, deploying, a
 
 ## Contribute
 We encourage all contributions to this repository via an
-[issue](https://github.com/XueyanZhang/awesome-ai-mode-api/issues)
+[issue](https://github.com/XueyanZhang/awesome-ai-model-api/issues)
 or a
-[pull request](https://github.com/XueyanZhang/awesome-ai-mode-api/pulls)
+[pull request](https://github.com/XueyanZhang/awesome-ai-model-api/pulls).
+
+If you add an entry, please star the repo first ⭐ — it helps others find the list.
