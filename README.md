@@ -13,6 +13,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [OpenAI](#openai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
+  - [AssetFeed](#assetfeed)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
@@ -20,7 +21,9 @@ A list of awesome AI Model API providers, platforms, projects
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [Luger](#luger)
+  - [11book](#11book)
   - [MartLLM](#martllm)
+  - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
@@ -32,6 +35,7 @@ A list of awesome AI Model API providers, platforms, projects
 - [Open Source Projects](#open-source-projects)
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
+  - [Free LLM API Hub](#free-llm-api-hub)
 - [DIY](#diy)
   - [Amazon Web Service](#amazon-web-service)
   - [Google Cloud](#google-cloud)
@@ -95,6 +99,17 @@ AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes
 [Models](https://aiwave.live/models/) |
 [Pricing](https://aiwave.live/pricing)
 
+### Brocoding
+Brocoding is a pay-per-token OpenAI-compatible gateway with one key for about 20 models, including Claude, GPT, Gemini, DeepSeek and Grok, at prices below the official ones; a one-command installer wires it into T3 Code, Claude Code, Codex and OpenCode.
+
+[Home](https://brocod.ing) | [Models](https://brocod.ing/models) | [Pricing](https://brocod.ing/models)
+### AssetFeed
+AssetFeed provides its own embedding, reranker and OCR models for developers, with OpenAI-compatible embeddings and chat endpoints and a Cohere-style rerank endpoint, plus an AI text detector API. Free accounts get 100 credits a month.
+
+[Home](https://assetfeed.com/) |
+[Models](https://assetfeed.com/models) |
+[Pricing](https://assetfeed.com/pricing)
+
 ### CloudGPU
 CloudGPU provides an OpenAI-compatible model API for developers.
 
@@ -141,6 +156,12 @@ Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (strea
 [Home](https://luger.ai/) |
 [Models](https://luger.ai/developers) |
 [Pricing](https://luger.ai/pricing)
+### 11book
+11book is an independent hosted OpenAI-compatible API gateway with one API key for Claude, GPT, Gemini and Grok models, pay-as-you-go USD billing, and request-level usage details.
+
+[Home](https://11book.ai/) |
+[Models](https://11book.ai/pricing) |
+[Pricing](https://11book.ai/pricing)
 
 ### MartLLM
 MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
@@ -148,6 +169,13 @@ MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) an
 [Home](https://martllm.com/) |
 [Models](https://martllm.com/models) |
 [Pricing](https://martllm.com/docs/pricing)
+
+### Modelflare
+Modelflare is a hosted OpenAI-compatible API gateway with one API key for GPT, Claude, Gemini and image and video models, provider routing, ordered fallback, and per-request usage and cost.
+
+[Home](https://modelflare.dev/) |
+[Models](https://docs.modelflare.dev/models/) |
+[Pricing](https://modelflare.dev/pricing)
 
 ### NLP Cloud
 NLP Cloud offers high performance NLP API based on top-tier ML models.
@@ -205,6 +233,14 @@ XiuRouter provides one API for leading models through OpenAI, Anthropic, and Gem
 [Models](https://docs.xiu.ai/router/models-pricing-usage/) |
 [Pricing](https://router.xiu.ai/pricing)
 
+### Plugsky
+Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one endpoint (`https://api.plugsky.com/v1`), flat Builder ($60/mo) and Scale ($120/mo) plans with no monthly token cap and no per-token overage, and private deployment by contract in Virginia, Frankfurt, UAE and Singapore (Riyadh on Enterprise only). Vendor-submitted; verify independently.
+
+[Home](https://plugsky.com/) |
+[Models](https://api.plugsky.com/v1/models) |
+[Pricing](https://plugsky.com/pricing) |
+[Enterprise API](https://plugsky.com/enterprise/ai-api-package)
+
 ## Open Source Projects
 
 ### Llama 2 Chat
@@ -219,6 +255,13 @@ Ollama.ai is an open-source project for building AI models.
 
 [Home](https://ollama.ai/) |
 [Models](#) |
+[Pricing](#)
+
+### Free LLM API Hub
+Free LLM API Hub is an open dataset (MIT) of AI model API providers that offer free tiers or trial credits, with a check date and a link to the provider's docs for each entry.
+
+[Home](https://freellmapihub.com/) |
+[Models](https://freellmapihub.com/api/) |
 [Pricing](#)
 
 ## DIY
