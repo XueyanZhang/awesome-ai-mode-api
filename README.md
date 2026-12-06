@@ -24,6 +24,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Luger](#luger)
   - [11book](#11book)
   - [MartLLM](#martllm)
+  - [ModelFold](#modelfold)
   - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
   - [Replicate](#replicate)
@@ -177,6 +178,11 @@ MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) an
 [Models](https://martllm.com/models) |
 [Pricing](https://martllm.com/docs/pricing)
 
+### ModelFold
+ModelFold provides one API key for chat, image generation, and video generation. Clients select the model in the request body.
+
+[Home](https://modelfold.ai/) |
+[API quickstart](https://modelfold.ai/docs/en/guide/quickstart)
 ### Modelflare
 Modelflare is a hosted OpenAI-compatible API gateway with one API key for GPT, Claude, Gemini and image and video models, provider routing, ordered fallback, and per-request usage and cost.
 
