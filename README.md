@@ -20,6 +20,7 @@ A list of awesome AI Model API providers, platforms, projects
   - [Deepinfra](#deepinfra)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
+  - [11book](#11book)
   - [MartLLM](#martllm)
   - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
@@ -142,6 +143,13 @@ Hugging Face is an AI community that provides access to thousands of pretrained 
 [Home](https://huggingface.co/) |
 [Models](https://huggingface.co/models) |
 [Pricing](https://huggingface.co/pricing)
+
+### 11book
+11book is an independent hosted OpenAI-compatible API gateway with one API key for Claude, GPT, Gemini and Grok models, pay-as-you-go USD billing, and request-level usage details.
+
+[Home](https://11book.ai/) |
+[Models](https://11book.ai/pricing) |
+[Pricing](https://11book.ai/pricing)
 
 ### MartLLM
 MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
