@@ -192,7 +192,7 @@ Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (strea
 [Models](https://luger.ai/developers) |
 [Pricing](https://luger.ai/pricing)
 ### 11book
-11book is an independent hosted OpenAI-compatible API gateway with one API key for Claude, GPT, Gemini and Grok models, pay-as-you-go USD billing, and request-level usage details.
+11book is an independent hosted API gateway with one API key for Claude and GPT models, speaking both OpenAI-compatible (Chat Completions / Responses) and Anthropic Messages protocols, pay-as-you-go USD billing, and request-level usage details.
 
 [Home](https://11book.ai/) |
 [Models](https://11book.ai/pricing) |
