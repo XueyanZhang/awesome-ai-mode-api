@@ -16,6 +16,7 @@ If this list helps you, please give it a star ⭐
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
   - [AssetFeed](#assetfeed)
+  - [Atlara](#atlara)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
@@ -116,6 +117,13 @@ AssetFeed provides its own embedding, reranker and OCR models for developers, wi
 [Home](https://assetfeed.com/) |
 [Models](https://assetfeed.com/models) |
 [Pricing](https://assetfeed.com/pricing)
+
+### Atlara
+Atlara is a local-first, OpenAI-compatible AI API. The Atlara desktop app runs open models on your own computer, and the same API at `https://api.atlara.ai/v1` serves them in the cloud: one key for open models (DeepSeek, GLM, Qwen) and Claude, GPT and Gemini, paid per token from prepaid credits.
+
+[Home](https://atlara.ai/) |
+[Models](https://atlara.ai/models) |
+[Docs](https://cloud.atlara.ai/docs)
 
 ### CloudGPU
 CloudGPU provides an OpenAI-compatible model API for developers.
